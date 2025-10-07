@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caravaggio - Home page</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('caravaggio-logo.jpg') no-repeat center center/cover;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      font-size: 2em;
+      letter-spacing: 2px;
+    }
+
+    header img {
+      height: 60px;
+      vertical-align: middle;
+      margin-left: 10px;
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 10px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #5a4040;
+    }
+
+    .home-content {
+      margin-top: 100px;
+      background: rgba(0, 0, 0, 0.4);
+      display: inline-block;
+      padding: 40px 60px;
+      border-radius: 20px;
+      animation: fadeIn 2.5s ease-in;
+    }
+
+    .home-content h2 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    .home-content p {
+      font-size: 1.3em;
+      margin-bottom: 30px;
+    }
+
+    .connect-btn {
+      background-color: #349e34;
+      color: #ffffff;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .connect-btn:hover {
+      background-color: #563a03;
+      color: white;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      width: 100%;
+      text-align: center;
+      color: #010000;
+      font-size: 0.9em;
+    }
+
+
+
+
+    @media (max-width: 768px) {
+  .menu-container {
+    padding: 20px;
+  }
+
+  .cones-column {
+    flex-direction: column !important;
+    align-items: center;
+  }
+
+  .menu-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-title {
+    text-align: center;
+    display: block;
+    width: 100%;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    CARAVAGGIO
+  </header>
+
+  <nav>
+    <ul>
+        <li><a href="ch.html">Chimney / BKF</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="desserts.html">Desserts</a></li>
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <div class="home-content">
+    <h2>Welcome to Caravaggio </h2>
+    <p>استمتعوا بأشهى الحلويات والمشروبات الساخنة والباردة ☕🍦</p>
+    <p> البحيره / كوم حماده- بجوار خير زمان :location 📍 </p>
+    <button class="connect-btn" onclick="showNumber()">  Contact Us 📞 </button>
+  </div>
+
+  <footer>
+    Caravaggio since 2020 . it's your home 
+
+  </footer>
+
+  <script>
+    function showNumber() {
+      alert("📞 DELIVERY : 01013905115 / 0453684038");
+    }
+  </script>
+
+</body>
+</html>
